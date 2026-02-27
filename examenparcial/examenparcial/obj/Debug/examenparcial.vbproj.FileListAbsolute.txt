@@ -1,0 +1,12 @@
+C:\Users\win512\Documents\Gerardo 24676 4B\examenparcial\examenparcial\bin\Debug\examenparcial.exe.config
+C:\Users\win512\Documents\Gerardo 24676 4B\examenparcial\examenparcial\bin\Debug\examenparcial.exe
+C:\Users\win512\Documents\Gerardo 24676 4B\examenparcial\examenparcial\bin\Debug\examenparcial.pdb
+C:\Users\win512\Documents\Gerardo 24676 4B\examenparcial\examenparcial\bin\Debug\examenparcial.xml
+C:\Users\win512\Documents\Gerardo 24676 4B\examenparcial\examenparcial\obj\Debug\examenparcial.vbprojAssemblyReference.cache
+C:\Users\win512\Documents\Gerardo 24676 4B\examenparcial\examenparcial\obj\Debug\examenparcial.Form1.resources
+C:\Users\win512\Documents\Gerardo 24676 4B\examenparcial\examenparcial\obj\Debug\examenparcial.Resources.resources
+C:\Users\win512\Documents\Gerardo 24676 4B\examenparcial\examenparcial\obj\Debug\examenparcial.vbproj.GenerateResource.cache
+C:\Users\win512\Documents\Gerardo 24676 4B\examenparcial\examenparcial\obj\Debug\examenparcial.vbproj.CoreCompileInputs.cache
+C:\Users\win512\Documents\Gerardo 24676 4B\examenparcial\examenparcial\obj\Debug\examenparcial.exe
+C:\Users\win512\Documents\Gerardo 24676 4B\examenparcial\examenparcial\obj\Debug\examenparcial.xml
+C:\Users\win512\Documents\Gerardo 24676 4B\examenparcial\examenparcial\obj\Debug\examenparcial.pdb
